@@ -1,0 +1,7 @@
+User-agent: *
+Disallow:
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: http://www.replace.co.za/sitemap.xml

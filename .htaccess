@@ -1,0 +1,13 @@
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^replace.co.za [NC,OR]
+RewriteCond %{HTTP_HOST} ^www.bullwhipdesign.dev [NC]
+
+RewriteEngine On 
+RewriteCond %{HTTPS} off 
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+RewriteEngine On
+RewriteCond %{HTTP_HOST} !^www.replace.co.za$
+RewriteRule ^(.*)$ https://www.replace.co.za/$1 [R=301,L]
+
+AddDefaultCharset utf-8
